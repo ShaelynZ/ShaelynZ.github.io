@@ -27,7 +27,7 @@
                   
                 </p>
                 <p>
-                  My research focuses on <b>human-centric generation</b>, including <b>video and audio-driven digital human generation in 2D or 3D</b> to facilitate teleconferencing, the film industry, and virtual reality applications.
+                  My research focuses on <b>human-centric generation</b>, including <b>digital human generation in 2D or 3D</b> to facilitate teleconferencing, the film industry, and virtual reality applications.
                 </p>
                 <p style="text-align:center">
                   <a href="mailto:szhaoax@connect.ust.hk">Email</a> &nbsp;/&nbsp;
@@ -50,14 +50,61 @@
           <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
 
 
-    <tr onmouseout="fhavatar_stop()" onmouseover="fhavatar_start()">
+    <tr onmouseout="gaublend_stop()" onmouseover="gaublend_start()">
+      <td style="padding:10px;width:20%;vertical-align:middle">
+        <div class="one">
+          <div class="two" id='gaublend_image'>
+              <img src='images/gaublend.jpg' width="230" style="margin-top: 40px;">
+          </div>
+          
+           <img src='images/gaublend.gif' width="230" style="margin-top: 40px;">
+        </div>
+        
+        <script type="text/javascript">
+          function gaublend_stop() {
+            document.getElementById('gaublend_image').style.opacity = "1";
+          }
+
+          function gaublend_start() {
+            document.getElementById('gaublend_image').style.opacity = "0";
+          }
+          gaublend_stop()
+        </script>
+      </td>
+      <td style="padding:15px;width:80%;vertical-align:middle">
+        <a href="https://shaelynz.github.io/gaublend_project/">
+			<span class="papertitle">GauBlend: Dynamic Gaussian Blending Bases via One-Step Diffusion for One-Shot Animatable Head Avatars
+</span>
+        </a>
+        <br>
+        <strong>Shuling Zhao</strong>,
+				Andrew Hung,
+        <a href="https://yaourtb.github.io/">Boyao Zhou</a>, 
+        <a href="https://www.danxurgb.net/">Dan Xu</a>
+
+        <br>
+        <em>arXiv</em> 2026
+        <br>
+        <a href="https://shaelynz.github.io/gaublend_project/">project page</a>
+        /
+        <a href="https://arxiv.org/abs/2611.38753">arXiv</a>
+        /
+        <a href="https://github.com/ShaelynZ/gaublend">code</a>
+        <p></p>
+        <p>
+				From a single image, GauBlend generates a canonical Gaussian avatar with a dynamic appearance blending basis via one-step diffusion. The basis can be efficient blended with driving expressions, enabling natural and fast animation.
+        </p>
+      </td>
+    </tr>
+    
+            <tr onmouseout="fhavatar_stop()" onmouseover="fhavatar_start()">
       <td style="padding:10px;width:20%;vertical-align:middle">
         <div class="one">
           <div class="two" id='fhavatar_video'>
-              <img src='images/fhavatar.gif' width="220" style="margin-top: 10px;">
+              <img src='images/fhavatar.gif' width="230" style="margin-top: 5px;">
           </div>
           
-           <img src='images/fhavatar.jpg' width="220" style="margin-top: 40px;">
+           <img src='images/fhavatar.jpg' width="230" style="margin-top: 40px;">
         </div>
         
         <script type="text/javascript">
@@ -85,6 +132,8 @@
         <br>
         <a href="https://shaelynz.github.io/fhavatar/">project page</a>
         /
+        <a href="https://link.springer.com/chapter/10.1007/978-3-032-37211-6_22">paper</a>
+        /
         <a href="https://arxiv.org/abs/2601.12770">arXiv</a>
         /
         <a href="https://github.com/ShaelynZ/fhavatar">code</a>
@@ -100,10 +149,10 @@
       <td style="padding:10px;width:20%;vertical-align:middle">
         <div class="one">
           <div class="two" id='sma_image'>
-             <img src='images/synergize_motion_appearance.jpg' width="220" style="margin-top: 30px;">
+             <img src='images/synergize_motion_appearance.jpg' width="230" style="margin-top: 30px;">
           </div>
           
-          <img src='images/synergize_motion_appearance.gif' width="220" style="margin-top: 30px;">
+          <img src='images/synergize_motion_appearance.gif' width="230" style="margin-top: 30px;">
         </div>
         
         <script type="text/javascript">
