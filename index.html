@@ -53,20 +53,20 @@
     <tr onmouseout="gaublend_stop()" onmouseover="gaublend_start()">
       <td style="padding:10px;width:20%;vertical-align:middle">
         <div class="one">
-          <div class="two" id='gaublend_image'>
-              <img src='images/gaublend.jpg' width="230" style="margin-top: 40px;">
+          <div class="two" id='gaublend_video'>
+              <img src='images/gaublend.gif' width="230" style="margin-top: 5px;">
           </div>
-          
-           <img src='images/gaublend.gif' width="230" style="margin-top: 40px;">
+
+          <img src='images/gaublend.jpg' width="230" style="margin-top: 40px;">
         </div>
         
         <script type="text/javascript">
-          function gaublend_stop() {
-            document.getElementById('gaublend_image').style.opacity = "1";
+          function gaublend_start() {
+            document.getElementById('gaublend_video').style.opacity = "1";
           }
 
-          function gaublend_start() {
-            document.getElementById('gaublend_image').style.opacity = "0";
+          function gaublend_stop() {
+            document.getElementById('gaublend_video').style.opacity = "0";
           }
           gaublend_stop()
         </script>
@@ -97,7 +97,7 @@
       </td>
     </tr>
     
-            <tr onmouseout="fhavatar_stop()" onmouseover="fhavatar_start()">
+    <tr onmouseout="fhavatar_stop()" onmouseover="fhavatar_start()">
       <td style="padding:10px;width:20%;vertical-align:middle">
         <div class="one">
           <div class="two" id='fhavatar_video'>
@@ -145,7 +145,7 @@
     </tr>
 
 
-      <tr onmouseout="sma_stop()" onmouseover="sma_start()">
+    <tr onmouseout="sma_stop()" onmouseover="sma_start()">
       <td style="padding:10px;width:20%;vertical-align:middle">
         <div class="one">
           <div class="two" id='sma_image'>
